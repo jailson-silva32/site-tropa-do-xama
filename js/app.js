@@ -15,6 +15,11 @@
     prog.style.width = (h > 0 ? scrollY / h * 100 : 0) + "%";
     topo.classList.toggle("fixo", scrollY > 12);
   }
+  var tRol;
+  addEventListener("scroll", function(){
+    prog.classList.add("rolando"); clearTimeout(tRol);
+    tRol = setTimeout(function(){ prog.classList.remove("rolando"); }, 220);
+  }, {passive:true});
   addEventListener("scroll", rolou, {passive:true}); rolou();
 
 
@@ -24,6 +29,14 @@
     if (!giro || !giro.parentElement) return;
     var larg = giro.parentElement.clientWidth || innerWidth;
     giro.style.setProperty("--k", Math.max(0.3, Math.min(1, (larg - 8) / 580)).toFixed(3));
+  }
+  if (giro && "IntersectionObserver" in window) {
+    var vidTab = giro.querySelector(".tab video");
+    new IntersectionObserver(function(es){
+      var vis = es[0].isIntersecting;
+      giro.classList.toggle("parado", !vis);       // fora da tela: pausa a animação e o vídeo (poupa bateria)
+      if (vidTab) { if (vis) { var p = vidTab.play(); if (p && p.catch) p.catch(function(){}); } else vidTab.pause(); }
+    }, {threshold: 0.05}).observe(giro);
   }
   ajustaGiro(); addEventListener("resize", ajustaGiro); addEventListener("orientationchange", ajustaGiro);
 
