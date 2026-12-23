@@ -15,7 +15,6 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div id="progresso"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-casa" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></symbol>
 <symbol id="i-graf" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-9M15 6h6v6"/></symbol>
@@ -41,6 +40,7 @@
     </nav>
     <div class="acoes-topo"><a class="btn pequeno vazado" href="membros.html"><span class="lg">Área de membros</span><span class="sm">Entrar</span></a><a class="btn pequeno" href="#baixar" data-cta>Em breve</a></div>
   </div>
+  <div id="progresso"></div>
 </header>
 
 <main id="inicio">
@@ -64,9 +64,9 @@
     <div>
       <div class="palco" id="palco">
         <div class="anel"></div>
-        <div class="chipw prof" data-prof="46" style="left:-2%;top:20%"><div class="chip"><i></i>R$/hora <b>58</b></div></div>
-        <div class="chipw prof" data-prof="56" style="right:-3%;top:44%"><div class="chip" style="animation-delay:-2s"><i style="background:var(--ouro);box-shadow:0 0 10px var(--ouro)"></i>Nota <b style="color:var(--bom)">4,86</b></div></div>
-        <div class="chipw prof" data-prof="40" style="right:0;bottom:12%"><div class="chip" style="animation-delay:-3.5s"><i style="background:var(--laranja);box-shadow:0 0 10px var(--laranja)"></i>Zona boa</div></div>
+        <div class="chipw c1 prof" data-prof="46" style="left:-2%;top:20%"><div class="chip"><i></i>R$/hora <b>58</b></div></div>
+        <div class="chipw c2 prof" data-prof="56" style="right:-3%;top:44%"><div class="chip" style="animation-delay:-2s"><i style="background:var(--ouro);box-shadow:0 0 10px var(--ouro)"></i>Nota <b style="color:var(--bom)">4,86</b></div></div>
+        <div class="chipw c3 prof" data-prof="40" style="right:0;bottom:12%"><div class="chip" style="animation-delay:-3.5s"><i style="background:var(--laranja);box-shadow:0 0 10px var(--laranja)"></i>Zona boa</div></div>
         <div class="flutua">
           <div class="fone prof" data-prof="26" id="foneHero">
             <div class="tela foto"><img src="img/copiloto-uberx.jpg" alt="Copiloto sobre uma oferta de corrida" fetchpriority="high"></div>
@@ -387,5 +387,6 @@
 
 <script src="js/config.js"></script>
 <script src="js/app.js" defer></script>
+<div id="rolagemCel" aria-hidden="true"><i></i></div>
 </body>
 </html>

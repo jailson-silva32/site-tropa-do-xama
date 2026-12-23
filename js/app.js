@@ -15,6 +15,66 @@
     prog.style.width = (h > 0 ? scrollY / h * 100 : 0) + "%";
     topo.classList.toggle("fixo", scrollY > 12);
   }
+
+  /* fogo na ponta da barra de progresso: partículas (faíscas e chamas) que sobem e vão para trás */
+  (function(){
+    var cv = document.createElement("canvas"), W = 110, H = 120, dpr = Math.min(devicePixelRatio || 1, 2);
+    cv.width = W * dpr; cv.height = H * dpr; prog.appendChild(cv);
+    if (matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+    var g = cv.getContext("2d"); g.scale(dpr, dpr);
+    var HX = 70, HY = 86, ps = [], ultimo = 0, t0 = 0, forte = 0;
+    function nova(){
+      var r = Math.random();
+      ps.push({ x: HX + (Math.random() - .5) * 5, y: HY + (Math.random() - .5) * 4,
+        vx: -(0.4 + Math.random() * 1.3), vy: -(0.25 + Math.random() * 1.1) * (r < .15 ? 1.7 : 1),
+        vida: 0, dura: 26 + Math.random() * 26, tam: 5 + Math.random() * 6, fase: Math.random() * 6.28, faisca: r < .12 });
+    }
+    function cor(p, a){
+      var k = p.vida / p.dura;                       // 0 novo -> 1 morrendo
+      var r = 255, gg = Math.round(190 - k * 150), b = Math.round(60 - k * 60);
+      return "rgba(" + r + "," + Math.max(gg, 20) + "," + Math.max(b, 0) + "," + a + ")";
+    }
+    function quadro(t){
+      requestAnimationFrame(quadro);
+      if (t - ultimo < 16) return; ultimo = t;
+      if (prog.offsetWidth < 1) { g.clearRect(0, 0, W, H); return; }
+      var rolando = prog.classList.contains("rolando");
+      forte += ((rolando ? 1 : 0) - forte) * .1;
+      var n = (rolando ? 3 : 2) + (Math.random() < .5 ? 1 : 0);
+      for (var i = 0; i < n; i++) nova();
+      g.clearRect(0, 0, W, H);
+      g.globalCompositeOperation = "lighter";
+      // brilho do núcleo, tremendo
+      var tr = 6 + Math.sin(t / 70) * 1.5 + Math.random() * 2 + forte * 4;
+      var gr = g.createRadialGradient(HX, HY, 0, HX, HY, tr * 2.6);
+      gr.addColorStop(0, "rgba(255,225,150,.8)"); gr.addColorStop(.35, "rgba(255,130,30,.4)"); gr.addColorStop(1, "rgba(255,80,0,0)");
+      g.fillStyle = gr; g.beginPath(); g.arc(HX, HY, tr * 2.6, 0, 6.28); g.fill();
+      for (var k = ps.length - 1; k >= 0; k--) {
+        var p = ps[k]; p.vida++;
+        if (p.vida > p.dura) { ps.splice(k, 1); continue; }
+        p.x += p.vx + Math.sin(p.vida * .35 + p.fase) * .5;   // ondula como chama
+        p.y += p.vy; p.vy -= .035;                             // sobe acelerando (calor)
+        var f = 1 - p.vida / p.dura;
+        var rad = p.faisca ? 1.4 : p.tam * (0.25 + f * .75);
+        var gp = g.createRadialGradient(p.x, p.y, 0, p.x, p.y, rad);
+        gp.addColorStop(0, cor(p, p.faisca ? .95 : .6 * f + .15));
+        gp.addColorStop(1, cor(p, 0));
+        g.fillStyle = gp; g.beginPath(); g.arc(p.x, p.y, rad, 0, 6.28); g.fill();
+      }
+    }
+    requestAnimationFrame(quadro);
+  })();
+  var rc = $("#rolagemCel"), rci = rc && rc.querySelector("i"), tCel;
+  function posCel(){
+    if (!rc || rc.offsetHeight < 10) return;
+    var h = document.documentElement.scrollHeight - innerHeight; if (h <= 0) return;
+    var altBarra = Math.max(44, rc.offsetHeight * innerHeight / document.documentElement.scrollHeight);
+    rci.style.height = altBarra + "px";
+    rci.style.transform = "translateY(" + ((rc.offsetHeight - altBarra) * scrollY / h).toFixed(1) + "px)";
+    rc.classList.add("ativa"); clearTimeout(tCel);
+    tCel = setTimeout(function(){ rc.classList.remove("ativa"); }, 900);
+  }
+  addEventListener("scroll", posCel, {passive:true});
   var tRol;
   addEventListener("scroll", function(){
     prog.classList.add("rolando"); clearTimeout(tRol);
