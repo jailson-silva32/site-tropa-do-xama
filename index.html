@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tropa do Xama</title>
+<meta name="claude:search" content="Página de divulgação do aplicativo Tropa do Xama para motoristas de Uber, 99 e inDrive. Tema preto com laranja e dourado, celulares com telas do app, números que sobem ao rolar, cartões que brilham e se inclinam com o mouse. Mostra o Copiloto de corridas, ganhos, despesas do carro, ranking, desafios e a Lojinha. Parecida com um site de lançamento de app.">
+<meta name="theme-color" content="#0a0807">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="progresso"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-casa" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></symbol>
+<symbol id="i-graf" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-9M15 6h6v6"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M3 11h18"/></symbol>
+<symbol id="i-barra" viewBox="0 0 24 24"><path d="M6 20V10M12 20V4M18 20v-7"/></symbol>
+<symbol id="i-mais" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></symbol>
+<symbol id="i-and" viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M11 18.500h2"/></symbol>
+<symbol id="i-tab" viewBox="0 0 24 24"><rect x="2.500" y="5" width="19" height="14" rx="2.500"/><path d="M11 16.500h2"/></symbol>
+</defs></svg>
+
+<div class="fundo"><b></b><b></b><b></b></div>
+<div class="grao"></div>
+
+<header class="topo" id="topo">
+  <div class="cx">
+    <a class="marca" href="#inicio"><img src="logo.png" alt="">Tropa do Xama</a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#numeros">Copiloto</a>
+      <a href="#lucro">Lucro do dia</a>
+      <a href="#funcoes">Funções</a>
+      <a href="#ranking">Ranking</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="acoes-topo"><a class="btn pequeno vazado" href="membros.html"><span class="lg">Área de membros</span><span class="sm">Entrar</span></a><a class="btn pequeno" href="#baixar" data-cta>Em breve</a></div>
+  </div>
+</header>
+
+<main id="inicio">
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="cx">
+    <div>
+      <span class="etiqueta"><i></i>Para quem vive de Uber, 99 e inDrive</span>
+      <h1>A corrida pagou.<br><span class="grad">Mas deu lucro?</span></h1>
+      <p class="sub">O Copiloto lê a oferta na tela, desconta combustível e desgaste do carro e mostra em segundos quanto sobra de verdade. Ganhos, despesas e a tropa no mesmo aplicativo.</p>
+      <div class="acoes">
+        <a class="btn" href="#baixar" data-cta>Em breve na Play Store</a>
+        <a class="btn vazado" href="#funcoes">Ver funções</a>
+      </div>
+      <div class="selos">
+        <span><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Android: celular e tablet</span>
+        <span><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Uber, 99 e inDrive</span>
+        <span><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Feito por motorista</span>
+      </div>
+    </div>
+    <div>
+      <div class="palco" id="palco">
+        <div class="anel"></div>
+        <div class="chipw prof" data-prof="46" style="left:-2%;top:20%"><div class="chip"><i></i>R$/hora <b>58</b></div></div>
+        <div class="chipw prof" data-prof="56" style="right:-3%;top:44%"><div class="chip" style="animation-delay:-2s"><i style="background:var(--ouro);box-shadow:0 0 10px var(--ouro)"></i>Nota <b style="color:var(--bom)">4,86</b></div></div>
+        <div class="chipw prof" data-prof="40" style="right:0;bottom:12%"><div class="chip" style="animation-delay:-3.5s"><i style="background:var(--laranja);box-shadow:0 0 10px var(--laranja)"></i>Zona boa</div></div>
+        <div class="flutua">
+          <div class="fone prof" data-prof="26" id="foneHero">
+            <div class="tela foto"><img src="img/copiloto-uberx.jpg" alt="Copiloto sobre uma oferta de corrida" fetchpriority="high"></div>
+          </div>
+        </div>
+      </div>
+      <p class="nota">Copiloto em uma oferta real. Endereços borrados.</p>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <div>
+    <span>Copiloto de corridas</span><span>Ganhos do dia</span><span>Despesas do carro</span><span>Mapa do turno</span><span>Ranking da tropa</span><span>Desafios</span><span>Lojinha</span><span>Cofre de metas</span>
+  </div>
+  <div>
+    <span>Copiloto de corridas</span><span>Ganhos do dia</span><span>Despesas do carro</span><span>Mapa do turno</span><span>Ranking da tropa</span><span>Desafios</span><span>Lojinha</span><span>Cofre de metas</span>
+  </div>
+</div>
+
+<!-- ============ NÚMEROS ============ -->
+<section id="numeros">
+  <div class="cx">
+    <div class="cab rv">
+      <span class="etiqueta">O que o app de corrida não mostra</span>
+      <h2>Três números decidem se a corrida <span class="grad">vale a pena</span></h2>
+      <p>O valor da oferta engana. O que conta é quanto você ganha por quilômetro, por hora e o que o carro gasta para rodar. O Copiloto faz essa conta antes de você aceitar.</p>
+    </div>
+    <div class="sim" id="sim">
+      <div class="mini">
+        <div class="card num rv tilt ok" id="cKm" data-d="0">
+          <div class="v">R$ <span id="vKm">2,20</span></div>
+          <div class="r">Ganho por km</div>
+          <small id="sKm">Acima da sua meta</small>
+        </div>
+        <div class="card num rv tilt ok" id="cHr" data-d="120">
+          <div class="v">R$ <span id="vHr">58</span></div>
+          <div class="r">Ganho por hora</div>
+          <small id="sHr">Acima da sua meta</small>
+        </div>
+        <div class="card num ruim rv tilt" data-d="240">
+          <div class="v">R$ <span id="vCu">0,74</span></div>
+          <div class="r">Custo por km do carro</div>
+          <small id="sCu">Sai do seu bolso</small>
+        </div>
+      </div>
+      <div class="card simp rv" data-d="120">
+        <h3>Simule uma corrida</h3>
+        <p class="sub">Mexa nas barras e veja os três números mudarem na hora.</p>
+        <div class="sg">
+          <div class="tit">A oferta</div>
+          <div class="sl2"><label for="iVal">Valor <b id="oVal"></b></label><input id="iVal" type="range" min="10" max="150" step="0.5" value="47"></div>
+          <div class="sl2"><label for="iKm">Distância <b id="oKm"></b></label><input id="iKm" type="range" min="1" max="60" step="0.5" value="21.4"></div>
+          <div class="sl2"><label for="iMin">Tempo <b id="oMin"></b></label><input id="iMin" type="range" min="5" max="120" step="1" value="49"></div>
+          <div class="sl2"><label for="iCus">Custo do carro <b id="oCus"></b></label><input id="iCus" type="range" min="0.3" max="1.5" step="0.01" value="0.74"></div>
+          <div class="tit">O que você quer ganhar</div>
+          <div class="sl2"><label for="mKm">Meta por km <b id="omKm"></b></label><input id="mKm" type="range" min="1" max="5" step="0.1" value="2"></div>
+          <div class="sl2"><label for="mHr">Meta por hora <b id="omHr"></b></label><input id="mHr" type="range" min="20" max="120" step="1" value="50"></div>
+        </div>
+        <div class="veredito" id="ver" role="status" aria-live="polite"><i class="bola"></i><div><strong id="verT">Vale a pena</strong><span id="verD"></span></div></div>
+      </div>
+    </div>
+    <p class="nota" style="text-align:left;margin-top:16px">Valores de exemplo para ilustrar. No app, a conta usa os dados do seu carro.</p>
+    <div class="tres3">
+      <div class="card rv tilt" data-d="0">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Decide na hora</h3>
+        <p>O cartão aparece por cima do app de corrida com o veredito: vale, está no limite ou é melhor recusar.</p>
+      </div>
+      <div class="card rv tilt" data-d="120">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 13l2-6h14l2 6M5 13v5h3v-2h8v2h3v-5"/><circle cx="8" cy="14" r="1"/><circle cx="16" cy="14" r="1"/></svg></div>
+        <h3>Conhece o seu carro</h3>
+        <p>Você cadastra consumo, combustível e manutenção uma vez. Daí em diante a conta é automática.</p>
+      </div>
+      <div class="card rv tilt" data-d="240">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M8 21h8M12 18v3"/></svg></div>
+        <h3>Uber, 99 e inDrive</h3>
+        <p>As três plataformas na mesma tela de ganhos, cada uma com o seu fechamento de dia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LUCRO DO DIA ============ -->
+<section id="lucro">
+  <div class="cx duas">
+    <div>
+      <div class="rv">
+        <span class="etiqueta">Fechamento do dia</span>
+        <h2 style="margin-top:16px">Para onde vai o <span class="grad">dinheiro do seu dia</span></h2>
+        <p class="mudo" style="margin-top:16px;max-width:34em">O que cai na plataforma ainda não é o que fica com você. No fim do turno o app mostra o caminho de cada real: o que entrou, o que o carro levou e o que sobrou.</p>
+      </div>
+      <div class="card rv" id="cascata-card" style="margin-top:26px;padding:26px 28px">
+        <div class="rosca-w" id="rosca-w">
+          <div class="rosca" id="rosca">
+            <svg viewBox="0 0 200 200" role="img" aria-label="De R$ 512,70 que entraram, sobraram R$ 312,50">
+              <circle class="orb" cx="100" cy="100" r="96"/>
+              <circle class="trilho" cx="100" cy="100" r="80"/>
+              <g transform="rotate(-90 100 100)">
+                <circle class="seg s1" cx="100" cy="100" r="80" pathLength="100" stroke="#3ddc84" style="--l:59.9;stroke-dashoffset:0;--dl:.1s"/>
+                <circle class="seg s2" cx="100" cy="100" r="80" pathLength="100" stroke="#ff4d3d" style="--l:26.6;stroke-dashoffset:-60.9;--dl:.5s"/>
+                <circle class="seg s3" cx="100" cy="100" r="80" pathLength="100" stroke="#ff9a3d" style="--l:10.5;stroke-dashoffset:-88.5;--dl:.9s"/>
+              </g>
+            </svg>
+            <div class="centro"><span class="r">Sobrou</span><span class="v">R$ <span data-conta="312.5" data-dec="2">312,50</span></span><small>61% do que entrou</small></div>
+          </div>
+          <ul class="leg">
+            <li data-f="0"><i class="pt" style="background:var(--ouro)"></i><span class="nm">Entrou</span><span class="vl" style="color:var(--ouro)">R$ <span data-conta="512.7" data-dec="2">512,70</span></span><span class="bar"><i style="--w:100%;--dl:.1s;background:linear-gradient(90deg,var(--laranja),var(--ouro))"></i></span></li>
+            <li data-f="2"><i class="pt" style="background:#ff4d3d"></i><span class="nm">Combustível</span><span class="vl" style="color:var(--ruim)">− <span data-conta="141.3" data-dec="2">141,30</span></span><span class="bar"><i style="--w:27.6%;--dl:.5s;background:#ff4d3d"></i></span></li>
+            <li data-f="3"><i class="pt" style="background:#ff9a3d"></i><span class="nm">Desgaste</span><span class="vl" style="color:#ff9a3d">− <span data-conta="58.9" data-dec="2">58,90</span></span><span class="bar"><i style="--w:11.5%;--dl:.9s;background:#ff9a3d"></i></span></li>
+            <li data-f="1"><i class="pt" style="background:var(--bom)"></i><span class="nm">Sobrou</span><span class="vl" style="color:var(--bom)">R$ <span data-conta="312.5" data-dec="2">312,50</span></span><span class="bar"><i style="--w:60.9%;--dl:1.3s;background:var(--bom)"></i></span></li>
+          </ul>
+        </div>
+        <p class="nota" style="text-align:left;margin-top:14px">Dia de exemplo. No app, o combustível e o desgaste vêm dos dados do seu carro.</p>
+      </div>
+    </div>
+    <div class="rv" data-d="150">
+      <div style="display:grid;place-items:center">
+        <div class="flutua" style="animation-delay:-2s">
+          <div class="fone prof" data-prof="20">
+            <div class="tela foto"><img src="img/financas-meta.jpg" alt="Tela de Finanças: quanto preciso faturar no mês" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUNÇÕES ============ -->
+<section id="funcoes">
+  <div class="cx">
+    <div class="cab centro rv">
+      <span class="etiqueta">Tudo no mesmo lugar</span>
+      <h2>Funções para quem <span class="grad">vive na rua</span></h2>
+      <p>Passe o mouse ou toque nos cartões. Cada um é uma parte do dia de quem dirige por aplicativo.</p>
+    </div>
+    <div class="grade">
+      <div class="card largo rv tilt" data-d="0">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+        <h3>Copiloto de corridas</h3>
+        <p>Lê a oferta na tela do app de corrida, calcula o lucro líquido e mostra o veredito por cima. Você ajusta o mínimo por km e por hora.</p>
+      </div>
+      <div class="card rv tilt" data-d="80">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M16 7.5c-1-1.2-2.4-1.7-4-1.7-2.2 0-3.7 1-3.7 2.600 0 1.800 1.500 2.300 3.700 2.800s3.900 1 3.900 2.800c0 1.600-1.600 2.700-3.900 2.700-1.800 0-3.300-.6-4.300-1.900"/></svg></div>
+        <h3>Ganhos</h3>
+        <p>Lance por plataforma, com km e horas. Campo de dinheiro que preenche como um caixa eletrônico.</p>
+      </div>
+      <div class="card rv tilt" data-d="160">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M14 3h-6a2 2 0 00-2 2v14a2 2 0 002 2h8a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+        <h3>Despesas e carro</h3>
+        <p>Combustível, manutenção e contas com lembrete de vencimento. O custo por km sai daqui.</p>
+      </div>
+      <div class="card rv tilt" data-d="0">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></div>
+        <h3>Mapa do turno</h3>
+        <p>Veja por onde você rodou em time-lapse, com o nome dos bairros e as regiões boas e ruins do dia.</p>
+      </div>
+      <div class="card rv tilt" data-d="80">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM7 6H4a3 3 0 003 4M17 6h3a3 3 0 01-3 4"/></svg></div>
+        <h3>Ranking da tropa</h3>
+        <p>Ranking do mês entre motoristas. Zera todo mês e conta só o que veio dos apps de corrida.</p>
+      </div>
+      <div class="card largo rv tilt" data-d="0">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg></div>
+        <h3>Lojinha</h3>
+        <p>Se vende bala, perfume ou carregador de carro, cadastre seus produtos e toque em Vender. A venda vira ganho, o custo vira despesa e o estoque desce sozinho.</p>
+      </div>
+      <div class="card largo rv tilt" data-d="160">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></div>
+        <h3>Desafios</h3>
+        <p>Metas em grupo com prazo, premiação e regras claras.</p>
+      </div>
+      <div class="card rv tilt" data-d="80">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/><circle cx="12" cy="15.500" r="1.200"/></svg></div>
+        <h3>Cofre e metas</h3>
+        <p>Separe uma parte do ganho para o que importa e acompanhe o quanto falta.</p>
+      </div>
+      <div class="card rv tilt" data-d="160">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 010-8 5 5 0 019.500-1A4 4 0 0117 18z"/><path d="M12 12v5M9.500 14.500L12 12l2.500 2.500"/></svg></div>
+        <h3>Backup na nuvem</h3>
+        <p>Troque de celular sem perder o histórico. Entre com a sua conta e recupere tudo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEQUE ============ -->
+<section id="telas">
+  <div class="cx">
+    <div class="cab centro rv">
+      <span class="etiqueta">Por dentro do app</span>
+      <h2>Olha como fica <span class="grad">na sua mão</span></h2>
+      <p>Passe o mouse sobre os celulares. Eles abrem e se mexem com o cursor.</p>
+    </div>
+    <div class="leque rv" id="leque">
+      <div class="fone e prof" data-prof="30"><div class="tela foto"><img src="img/funcoes.jpg" alt="Menu com todas as funções do app" loading="lazy" decoding="async"></div></div>
+      <div class="fone m prof" data-prof="12"><div class="tela foto"><video src="img/mapa-dia.mp4" poster="img/mapa-dia-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Mapa do dia no app"></video></div></div>
+      <div class="fone d prof" data-prof="30"><div class="tela foto"><img src="img/ranking.jpg" alt="Ranking da tropa" loading="lazy" decoding="async"></div></div>
+    </div>
+    <p class="nota" style="margin-top:0">Telas reais do app, com dados de teste.</p>
+  </div>
+</section>
+
+<!-- ============ RANKING ============ -->
+<section id="ranking">
+  <div class="cx duas">
+    <div class="rv">
+      <span class="etiqueta">Ranking e desafios</span>
+      <h2 style="margin:16px 0">Quem roda mais, <span class="grad">aparece</span></h2>
+      <p class="mudo" style="max-width:34em">Todo mês o ranking zera e a tropa começa de novo. Nos desafios, o administrador define o período, a meta e a premiação. As regras são as mesmas para todos.</p>
+      <ul class="regras">
+                <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span><strong>Cada plataforma no seu dia.</strong> 99 e inDrive contam de 0h a 0h. A Uber conta das 4h às 4h.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span><strong>Prazo e lembretes.</strong> Em desafio com participação, o app avisa um dia antes e no dia do prazo.</span></li>
+              </ul>
+    </div>
+    <div class="card quadro rv tilt" data-d="150" style="padding:28px">
+      <div class="tit"><b>Desafio de janeiro</b><span class="mini" style="color:var(--mudo)">Exemplo</span></div>
+      <div class="jog"><span class="p">1º</span><span class="n">GG<small>22 dias lançados</small><span class="selo">Bateu a meta</span></span><span class="t">R$ 20.940</span></div>
+      <div class="jog"><span class="p">2º</span><span class="n">Paulo<small>21 dias lançados</small><span class="selo">Bateu a meta</span></span><span class="t">R$ 20.310</span></div>
+      <div class="jog eu"><span class="p">3º</span><span class="n">Você<small>21 dias lançados</small><span class="selo">Bateu a meta</span></span><span class="t">R$ 19.870</span></div>
+      <div class="jog"><span class="p">4º</span><span class="n">Luiz Fernando<small>20 dias lançados</small><span class="selo">Bateu a meta</span></span><span class="t">R$ 18.650</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ANDROID ============ -->
+<section id="android">
+  <div class="cx android">
+    <div class="rv">
+      <span class="etiqueta">Para Android</span>
+      <h2 style="margin:16px 0">Do celular ao <span class="grad">tablet</span></h2>
+      <p class="mudo" style="max-width:32em">O app foi feito para Android e se ajusta ao tamanho da tela. No celular você decide a corrida. No tablet fica fácil conferir o mapa do dia e as contas com calma.</p>
+      <div class="plat">
+        <span><svg viewBox="0 0 24 24"><use href="#i-and"/></svg>Celular Android</span>
+        <span><svg viewBox="0 0 24 24"><use href="#i-tab"/></svg>Tablet Android</span>
+      </div>
+    </div>
+    <div class="rv" data-d="150" style="display:grid;place-items:center">
+      <div class="giro" id="giro"><div class="giro-k"><div class="flutua"><div class="gp prof" data-prof="16"><div class="dev">
+        <div class="fr"><div class="sc"><img src="img/inicio.jpg" alt="Tela inicial do app com faturamento, despesas e lucro do dia" decoding="async"><video src="img/mapa-tablet.mp4" poster="img/mapa-tablet-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Radar de eventos no tablet"></video><i class="nt"></i></div></div>
+        <div class="bk"></div><i class="sl" style="transform:translateZ(-6.0px)"></i><i class="sl" style="transform:translateZ(-4.5px)"></i><i class="sl" style="transform:translateZ(-3.0px)"></i><i class="sl" style="transform:translateZ(-1.5px)"></i><i class="sl" style="transform:translateZ(0.0px)"></i><i class="sl" style="transform:translateZ(1.5px)"></i><i class="sl" style="transform:translateZ(3.0px)"></i><i class="sl" style="transform:translateZ(4.5px)"></i><i class="sl" style="transform:translateZ(6.0px)"></i>
+      </div></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section id="como">
+  <div class="cx">
+    <div class="cab centro rv">
+      <span class="etiqueta">Como funciona</span>
+      <h2>Do download ao <span class="grad">primeiro lucro</span></h2>
+    </div>
+    <div class="passos">
+      <div class="card rv tilt" data-d="0"><span class="n0">1</span>
+        <h3>Instale e cadastre o carro</h3>
+        <p>Informe o consumo, o combustível e o que você quer ganhar no mínimo por km e por hora. Leva poucos minutos.</p></div>
+      <div class="card rv tilt" data-d="120"><span class="n0">2</span>
+        <h3>Autorize a leitura da tela</h3>
+        <p>O Android pede a permissão de acessibilidade. É ela que deixa o Copiloto ler a oferta e mostrar o veredito por cima do app de corrida.</p></div>
+      <div class="card rv tilt" data-d="240"><span class="n0">3</span>
+        <h3>Rode e feche o dia</h3>
+        <p>Aceite só o que vale a pena. No fim do turno, confira o resumo, o mapa e o que sobrou.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DÚVIDAS ============ -->
+<section id="duvidas">
+  <div class="cx">
+    <div class="cab centro rv">
+      <span class="etiqueta">Perguntas frequentes</span>
+      <h2>Antes de <span class="grad">instalar</span></h2>
+    </div>
+    <div class="faq rv" id="faq">
+      <div class="q"><button aria-expanded="false">O app mexe nos aplicativos de corrida?<span class="mais"></span></button><div class="resp"><div><p>Não. Ele só lê a tela para calcular o lucro e mostrar o resultado. Ele não aceita nem recusa corridas por você. Confira os termos de cada plataforma e use por sua conta.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">Funciona com quais aplicativos?<span class="mais"></span></button><div class="resp"><div><p>Uber, 99 e inDrive, no Android. Outras plataformas podem vir depois.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">Tem versão para iPhone?<span class="mais"></span></button><div class="resp"><div><p>Por enquanto não. O app é só para Android.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">Quanto custa?<span class="mais"></span></button><div class="resp"><div><p>O preço ainda não foi definido. Quando for, vai estar aqui, antes do lançamento.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">O ranking mistura a Lojinha e os meus km?<span class="mais"></span></button><div class="resp"><div><p>Não. O ranking e os desafios contam só o valor ganho em Uber, 99 e inDrive. Km, horas e vendas da Lojinha ficam só no seu mês.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">Posso trocar de celular sem perder meus dados?<span class="mais"></span></button><div class="resp"><div><p>Sim. Entre com a sua conta no celular novo e recupere o backup. Você também pode enviar o backup na hora, na tela Minha conta.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">E a minha privacidade?<span class="mais"></span></button><div class="resp"><div><p>Leia a <a href="politica-de-privacidade.html" style="color:var(--ouro)">política de privacidade</a> e os <a href="termos-de-uso.html" style="color:var(--ouro)">termos de uso</a>. Eles contam quais dados o app usa e para quê.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL ============ -->
+<section class="final" id="baixar">
+  <div class="cx">
+    <div class="caixa rv">
+      <img src="logo.png" alt="Chama da Tropa do Xama">
+      <h2>Entre para a <span class="grad">tropa</span></h2>
+      <p>O Tropa do Xama está chegando à Play Store. Assim que sair, o botão de download aparece aqui.</p>
+      <div class="acoes">
+        <a class="btn" href="#baixar" data-cta>Quero ser avisado</a>
+        <a class="btn vazado" href="#inicio">Voltar ao topo</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="cx">
+    <div class="l">
+      <a class="marca" href="#inicio"><img src="logo.png" alt="">Tropa do Xama</a>
+      <small>O Tropa do Xama não tem ligação com Uber, 99 ou inDrive. Esses nomes pertencem às suas empresas e aparecem aqui só para dizer com quais apps o aplicativo funciona.</small>
+    </div>
+    <div class="l">
+      <a href="politica-de-privacidade.html">Política de privacidade</a>
+      <a href="termos-de-uso.html">Termos de uso</a>
+      <span>© 2026 Tropa do Xama</span>
+      <a class="por" href="https://primeirosite-2que015n7-jailson-silva32.vercel.app/" target="_blank" rel="noopener">by <b>Dev Jailson</b></a>
+    </div>
+  </div>
+</footer>
+
+<div id="aviso" role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

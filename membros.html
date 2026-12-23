@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Área de membros | Tropa do Xama</title>
+<meta name="theme-color" content="#0a0807">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/membros.css">
+</head>
+<body class="membros">
+<div class="fundo"><b></b><b></b><b></b></div>
+<div class="grao"></div>
+
+<header class="topo fixo" id="topo">
+  <div class="cx">
+    <a class="marca" href="index.html"><img src="logo.png" alt="">Tropa do Xama</a>
+    <div class="acoes-topo">
+      <a class="btn pequeno vazado" href="index.html"><span class="lg">Voltar ao site</span><span class="sm">Site</span></a>
+      <button class="btn pequeno vazado" id="sair" type="button" hidden>Sair</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ LOGIN ============ -->
+<section class="tela" id="vLogin">
+  <div class="caixa-login card">
+    <img src="logo.png" alt="Chama da Tropa do Xama" class="chama">
+    <h1>Área de <span class="grad">membros</span></h1>
+    <p class="mudo">Entre com o mesmo e-mail e a mesma senha que você usa no aplicativo.</p>
+    <form id="fLogin" novalidate>
+      <label class="campo"><span>E-mail</span><input id="lEmail" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com" required></label>
+      <label class="campo"><span>Senha</span>
+        <div class="senha"><input id="lSenha" type="password" autocomplete="current-password" placeholder="Sua senha" required><button type="button" id="ver" aria-label="Mostrar senha">Mostrar</button></div>
+      </label>
+      <p class="erro" id="lErro" role="alert" hidden></p>
+      <button class="btn" type="submit">Entrar</button>
+      <button class="link" type="button" id="esqueci">Esqueci minha senha</button>
+    </form>
+    <div class="previa-aviso" id="avisoPrevia" hidden>
+      <b>Prévia da área de membros</b>
+      <span>O login real será ligado junto com a integração. Enquanto isso, veja como a tela vai ficar, com dados de exemplo.</span>
+      <button class="btn vazado pequeno" id="verPrevia" type="button">Ver a prévia</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTA ============ -->
+<section class="tela" id="vConta" hidden>
+  <div class="cx">
+    <div class="faixa-previa" id="faixaPrevia" hidden>
+      <span><b>Prévia</b> · dados de exemplo</span>
+      <span class="estados" role="group" aria-label="Simular estado do plano">
+        <button type="button" data-est="ativo" class="on">Plano ativo</button>
+        <button type="button" data-est="aguardando">Aguardando pagamento</button>
+        <button type="button" data-est="sem">Sem plano</button>
+      </span>
+    </div>
+
+    <div class="ola"><h1>Olá, <span class="grad" id="nome">Motorista</span></h1><p class="mudo">Aqui você acompanha seu plano e baixa o aplicativo.</p></div>
+
+    <div class="notif" id="notif" hidden role="status">
+      <i class="gira"></i>
+      <div><b>Confirmando seu pagamento com a Cakto…</b><span>Leva alguns segundos. Pode deixar esta tela aberta.</span></div>
+    </div>
+
+    <div class="grade-conta">
+      <div class="card plano" id="cPlano">
+        <span class="etiqueta" id="pTag">Plano ativo</span>
+        <h2 id="pTit">Ativo até <span class="grad" id="pData">30/12</span></h2>
+        <p class="mudo" id="pTxt">Seu acesso está liberado no aplicativo.</p>
+        <div class="barra-dias" aria-hidden="true"><i id="pBarra" style="--w:70%"></i></div>
+        <small class="mudo" id="pDias"></small>
+      </div>
+
+      <div class="card baixar">
+        <h3>Baixar o aplicativo</h3>
+        <p class="mudo">Disponível para Android, celular e tablet.</p>
+        <a class="btn" id="bPlay" href="#" data-play>Play Store</a>
+      </div>
+
+      <div class="card dados">
+        <h3>Meus dados</h3>
+        <dl><dt>Nome</dt><dd id="dNome">-</dd><dt>E-mail</dt><dd id="dEmail">-</dd></dl>
+        <button class="btn vazado pequeno" type="button" id="bSenha" aria-expanded="false" aria-controls="fSenha">Trocar senha</button>
+        <form id="fSenha" class="drop" novalidate hidden>
+          <label class="campo"><span>Nova senha</span><input id="nSenha" type="password" autocomplete="new-password" minlength="6" placeholder="Mínimo 6 caracteres"></label>
+          <label class="campo"><span>Repita a nova senha</span><input id="nSenha2" type="password" autocomplete="new-password" placeholder="Repita"></label>
+          <p class="erro" id="sErro" role="alert" hidden></p>
+          <button class="btn pequeno" type="submit">Salvar nova senha</button>
+        </form>
+      </div>
+
+      <div class="card assin">
+        <h3>Assinatura</h3>
+        <p class="mudo">Renove ou troque de plano. O pagamento é feito no site da Cakto, com Pix ou cartão.</p>
+        <button class="btn" type="button" id="bAssin" aria-expanded="false" aria-controls="planos">Renovar ou fazer upgrade</button>
+        <div class="planos drop" id="planos" hidden>
+          <button type="button" class="plano-op" data-plano="mensal"><b>Mensal</b><span>Pague mês a mês</span></button>
+          <button type="button" class="plano-op" data-plano="semestral"><b>Semestral</b><span>6 meses de uma vez</span></button>
+          <button type="button" class="plano-op" data-plano="anual"><b>Anual</b><span>12 meses de uma vez</span></button>
+          <small class="mudo">O valor de cada plano aparece na página de pagamento.</small>
+        </div>
+      </div>
+
+      <div class="card codigo">
+        <h3>Já paguei e o acesso não apareceu</h3>
+        <p class="mudo">Digite o código do pedido. Ele está no e-mail de confirmação que a Cakto enviou depois do pagamento.</p>
+        <form id="fCodigo" class="linha-form" novalidate>
+          <input id="cod" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Código do pedido" aria-label="Código do pedido">
+          <button class="btn" type="submit">Ativar</button>
+        </form>
+        <p class="erro" id="cErro" role="alert" hidden></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="aviso" role="status"></div>
+<script src="js/config.js"></script>
+<script src="js/membros.js" defer></script>
+</body>
+</html>

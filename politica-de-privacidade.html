@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade - Tropa do Xama</title>
+<meta name="theme-color" content="#0a0807">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0807;--card:#16110d;--linha:#2b2119;--laranja:#ff6a13;--ouro:#ffc23d;--texto:#f6efe7;--mudo:#a89c90;--bom:#3ddc84;
+--display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--corpo:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--texto);font-family:var(--corpo);font-size:17px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:var(--display);text-transform:uppercase;line-height:.98;font-weight:900;text-wrap:balance}
+h1{font-size:clamp(44px,7vw,84px)}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+a{color:inherit}
+.cx{width:min(860px,100% - 40px);margin-inline:auto}
+.grad{background:linear-gradient(95deg,var(--laranja),var(--ouro));-webkit-background-clip:text;background-clip:text;color:transparent}
+.fundo{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.fundo b{position:absolute;border-radius:50%;filter:blur(110px);opacity:.3}
+.fundo b:nth-child(1){width:480px;height:480px;background:#ff5a00;left:-140px;top:4%;animation:f1 22s ease-in-out infinite alternate}
+.fundo b:nth-child(2){width:420px;height:420px;background:#ffb300;right:-150px;top:50%;opacity:.18;animation:f2 26s ease-in-out infinite alternate}
+@keyframes f1{to{transform:translate(120px,80px) scale(1.15)}}
+@keyframes f2{to{transform:translate(-140px,-60px) scale(1.1)}}
+#progresso{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--laranja),var(--ouro));z-index:60;box-shadow:0 0 12px var(--laranja)}
+.topo{position:sticky;top:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.topo.fixo{background:rgba(10,8,7,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--linha)}
+.topo .cx{width:min(1180px,100% - 40px);display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;font-family:var(--display);font-weight:900;font-size:24px;letter-spacing:.03em;text-transform:uppercase}
+.marca img{width:36px;height:36px}
+.voltar{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--linha);padding:10px 16px;border-radius:12px;white-space:nowrap;transition:border-color .2s,background .2s,transform .2s}
+.voltar:hover{border-color:var(--laranja);background:rgba(255,106,19,.08);transform:translateX(-3px)}
+.voltar:active{transform:scale(.96)}
+.cab{padding:64px 0 30px}
+.etiqueta{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro);border:1px solid rgba(255,194,61,.35);padding:6px 12px;border-radius:99px;background:rgba(255,194,61,.06);margin-bottom:18px}
+.cab p{color:var(--mudo);margin-top:16px;max-width:34em}
+.dados{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 26px}
+.dado{border:1px solid var(--linha);border-radius:16px;padding:14px 18px;background:var(--card)}
+.dado small{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mudo)}
+.dado b{font-weight:700}
+.pend{color:var(--ouro);background:rgba(255,194,61,.1);border:1px dashed rgba(255,194,61,.5);border-radius:6px;padding:0 6px;font-weight:700}
+.aviso{border:1px solid rgba(255,194,61,.4);background:rgba(255,194,61,.06);border-radius:16px;padding:14px 18px;color:#e9d9b0;font-size:15px;margin-bottom:26px}
+.sec{--mx:50%;--my:50%;position:relative;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01)),var(--card);border:1px solid var(--linha);border-radius:22px;padding:26px 28px 26px 84px;margin-bottom:14px;overflow:hidden;transition:border-color .3s,box-shadow .35s,opacity .8s cubic-bezier(.2,.8,.2,1),translate .8s cubic-bezier(.2,.8,.2,1)}
+.sec::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(255,160,70,.15),transparent 60%);opacity:0;transition:opacity .35s;pointer-events:none}
+.sec:hover::before{opacity:1}
+.sec:hover{border-color:rgba(255,106,19,.5);box-shadow:0 24px 60px -28px rgba(255,106,19,.45)}
+.sec .n{position:absolute;left:24px;top:24px;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:24px;color:var(--ouro);background:rgba(255,106,19,.12);border:1px solid rgba(255,106,19,.3);transition:transform .4s}
+.sec:hover .n{transform:scale(1.12) rotate(-5deg)}
+.sec h2{margin-bottom:10px;padding-top:6px}
+.sec p,.sec li{color:#cdc2b6;font-size:16px}
+.sec ul{margin:8px 0 0 18px;display:flex;flex-direction:column;gap:8px}
+.sec li::marker{color:var(--laranja)}
+.sec b{color:var(--texto)}
+.sec a{color:var(--ouro)}
+.rv.pre{opacity:0;translate:0 30px}
+footer{border-top:1px solid var(--linha);margin-top:40px;padding:34px 0 48px;color:var(--mudo);font-size:14px}
+footer .cx{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+footer a{text-decoration:none;transition:color .2s}
+footer a:hover{color:var(--ouro)}
+.por{display:inline-flex;gap:6px;font-size:12px;font-weight:700;letter-spacing:.04em;opacity:.8}
+.por b{color:var(--ouro);font-weight:800}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px;border-radius:8px}
+@media (max-width:620px){.dados{grid-template-columns:1fr}.sec{padding:78px 22px 22px}.sec .n{left:22px;top:22px}.voltar span{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="progresso"></div>
+<div class="fundo"><b></b><b></b></div>
+<header class="topo" id="topo"><div class="cx">
+  <a class="marca" href="index.html"><img src="logo.png" alt="">Tropa do Xama</a>
+  <a class="voltar" href="index.html">← <span>Voltar ao site</span></a>
+</div></header>
+<main class="cx">
+  <div class="cab">
+    <span class="etiqueta">Privacidade</span>
+    <h1>Política de <span class="grad">privacidade</span></h1>
+    <p>Quais dados o app usa, para que servem e quais são os seus direitos.</p>
+  </div>
+  <div class="dados">
+    <div class="dado"><small>Última atualização</small><b><span class="pend">[DATA]</span></b></div>
+    <div class="dado"><small>Contato</small><b><span class="pend">[SEU E-MAIL]</span></b></div>
+    <div class="dado" style="grid-column:1/-1"><small>Responsável</small><b><span class="pend">[SEU NOME COMPLETO OU EMPRESA]</span></b></div>
+  </div>
+  <div class="aviso">Modelo base. Revise com um advogado antes de publicar e preencha os campos em amarelo.</div>
+<article class="sec rv"><span class="n">1</span><h2>O que o app faz</h2><p>O Tropa do Xama ajuda motoristas de aplicativo a calcular o ganho das corridas e a organizar ganhos, gastos e dados do veículo.</p></article>
+<article class="sec rv"><span class="n">2</span><h2>Dados que tratamos</h2><ul>
+<li><b>Leitura de tela (Serviço de Acessibilidade):</b> texto exibido nos apps Uber, 99 e inDrive (valor, distância, tempo, endereços, nota do passageiro, saldo e número de corridas do dia) e, na 99 e no inDrive, captura de tela lida no próprio aparelho (OCR). Esse conteúdo é processado no celular e <b>não é enviado a servidores</b>. O app não aceita, recusa nem toca na tela por você.</li>
+<li><b>Localização (GPS):</b> usada para registrar quilometragem e percurso do turno, guardados no aparelho.</li>
+<li><b>Câmera e microfone:</b> usados somente se você ativar a gravação; os vídeos ficam no aparelho.</li>
+<li><b>Conta:</b> nome, e-mail e senha (autenticação Firebase/Google).</li>
+<li><b>Ranking e desafios:</b> total de ganhos por dia, nome de exibição e posição.</li>
+<li><b>Backup na nuvem:</b> cópia dos seus dados financeiros e de turno, vinculada à sua conta, para recuperação em outro aparelho.</li>
+<li><b>Mapas:</b> o Mapbox recebe a região do mapa exibida.</li>
+</ul></article>
+<article class="sec rv"><span class="n">3</span><h2>Finalidades e compartilhamento</h2><p>Usamos os dados para prestar as funções do app. Não vendemos dados. Compartilhamos apenas com provedores necessários: Google Firebase (autenticação e banco de dados) e Mapbox (mapas).</p></article>
+<article class="sec rv"><span class="n">4</span><h2>Seus direitos (LGPD)</h2><p>Você pode solicitar acesso, correção, exclusão dos seus dados e revogar consentimentos pelo e-mail acima. Para excluir a conta e o backup, escreva para o contato informado.</p></article>
+<article class="sec rv"><span class="n">5</span><h2>Gravação de passageiros</h2><p>Quem usa a câmera é responsável por avisar os passageiros (por exemplo, adesivo de veículo monitorado) e cumprir a legislação.</p></article>
+<article class="sec rv"><span class="n">6</span><h2>Segurança e retenção</h2><p>Adotamos medidas razoáveis de segurança. Mantemos os dados enquanto a conta existir ou até você pedir a exclusão.</p></article>
+<article class="sec rv"><span class="n">7</span><h2>Alterações</h2><p>Podemos atualizar esta política; a data acima indica a versão vigente.</p></article>
+</main>
+<footer><div class="cx">
+  <span>© 2026 Tropa do Xama · <a href="termos-de-uso.html">Termos de uso</a></span>
+  <a class="por" href="https://primeirosite-2que015n7-jailson-silva32.vercel.app/" target="_blank" rel="noopener">by <b>Dev Jailson</b></a>
+</div></footer>
+<script>
+(function(){
+  var prog=document.getElementById("progresso"),topo=document.getElementById("topo");
+  function rolou(){var h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+"%";topo.classList.toggle("fixo",scrollY>12);}
+  addEventListener("scroll",rolou,{passive:true});rolou();
+  var reduz=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var secs=Array.prototype.slice.call(document.querySelectorAll(".sec"));
+  secs.forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px");});});
+  if(!reduz&&"IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove("pre");io.unobserve(e.target);}});},{threshold:0.1});
+    secs.forEach(function(c){if(c.getBoundingClientRect().top>innerHeight*0.92){c.classList.add("pre");io.observe(c);}});
+  }
+})();
+</script>
+</body>
+</html>

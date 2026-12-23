@@ -1,0 +1,60 @@
+[hidden]{display:none!important}
+/* Área de membros */
+.membros main{min-height:calc(100vh - 68px);padding:30px 0 80px}
+.tela[hidden]{display:none}
+.caixa-login{width:min(440px,100% - 32px);margin:24px auto 0;padding:34px 30px;text-align:center;display:flex;flex-direction:column;gap:14px}
+.caixa-login .chama{width:76px;height:76px;margin:0 auto;filter:drop-shadow(0 0 24px rgba(255,106,19,.55))}
+.caixa-login h1{font-size:clamp(40px,9vw,56px)}
+.caixa-login form{display:flex;flex-direction:column;gap:14px;text-align:left;margin-top:8px}
+.campo{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600}
+.campo input,.linha-form input{width:100%;font:500 16px var(--corpo);color:var(--texto);background:#0f0b08;border:1px solid var(--linha);border-radius:12px;padding:13px 14px;outline:0;transition:border-color .2s,box-shadow .2s}
+.campo input:focus,.linha-form input:focus{border-color:var(--laranja);box-shadow:0 0 0 4px rgba(255,106,19,.18)}
+.senha{position:relative}.senha input{padding-right:84px}
+.senha button{position:absolute;right:6px;top:50%;translate:0 -50%;background:none;border:0;color:var(--ouro);font:700 13px var(--corpo);cursor:pointer;padding:8px 10px}
+.erro{color:var(--ruim);font-size:14px;font-weight:600}
+.erro.ok{color:var(--bom)}
+.link{background:none;border:0;color:var(--mudo);font:600 14px var(--corpo);cursor:pointer;text-decoration:underline;text-underline-offset:3px;align-self:center}
+.link:hover{color:var(--ouro)}
+.previa-aviso{display:flex;flex-direction:column;gap:10px;align-items:center;border:1px dashed rgba(255,194,61,.5);background:rgba(255,194,61,.06);border-radius:16px;padding:16px;font-size:14px;color:var(--mudo)}
+.previa-aviso b{color:var(--ouro);font-size:15px}
+.faixa-previa{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;border:1px dashed rgba(255,194,61,.5);background:rgba(255,194,61,.06);border-radius:14px;padding:10px 14px;font-size:14px;color:var(--mudo);margin-bottom:22px}
+.faixa-previa b{color:var(--ouro)}
+.estados{display:flex;flex-wrap:wrap;gap:6px}
+.estados button{font:700 13px var(--corpo);color:var(--texto);background:transparent;border:1px solid var(--linha);border-radius:99px;padding:7px 12px;cursor:pointer;transition:background .2s,border-color .2s}
+.estados button.on{background:var(--laranja);border-color:var(--laranja);color:#120a04}
+.ola{margin-bottom:22px}.ola h1{font-size:clamp(40px,7vw,72px)}
+.notif{display:flex;gap:14px;align-items:center;border:1px solid var(--ouro);background:rgba(255,194,61,.08);border-radius:16px;padding:16px 18px;margin-bottom:18px;animation:entra .5s cubic-bezier(.2,.8,.2,1)}
+.notif[hidden]{display:none}
+.notif div{display:flex;flex-direction:column}.notif b{color:var(--ouro)}.notif span{font-size:14px;color:var(--mudo)}
+.notif .gira{width:22px;height:22px;border-radius:50%;border:3px solid rgba(255,194,61,.3);border-top-color:var(--ouro);flex:none;animation:rodar 1s linear infinite}
+@keyframes rodar{to{rotate:360deg}}
+@keyframes entra{from{opacity:0;translate:0 -10px}}
+.grade-conta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grade-conta .card{padding:26px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.grade-conta .plano h2{font-size:clamp(34px,5vw,56px)}
+.grade-conta .codigo{grid-column:1/-1}
+.barra-dias{width:100%;height:8px;border-radius:99px;background:#241b14;overflow:hidden}
+.barra-dias i{display:block;height:100%;width:var(--w);border-radius:99px;background:linear-gradient(90deg,var(--laranja),var(--ouro));transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.plano.sem .barra-dias,.plano.aguardando .barra-dias{display:none}
+.plano.sem .etiqueta{color:var(--ruim);border-color:rgba(255,77,61,.4)}
+.plano.aguardando .etiqueta{color:var(--ouro)}
+.dados dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;width:100%;font-size:15px}
+.dados dt{color:var(--mudo)}.dados dd{font-weight:600;overflow-wrap:anywhere}
+.drop{width:100%;display:flex;flex-direction:column;gap:12px;animation:entra .35s cubic-bezier(.2,.8,.2,1)}
+.drop[hidden]{display:none}
+.planos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.planos small{grid-column:1/-1}
+.plano-op{font:inherit;color:var(--texto);text-align:left;background:#0f0b08;border:1px solid var(--linha);border-radius:14px;padding:14px;cursor:pointer;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,transform .2s,background .2s}
+.plano-op b{font-family:var(--display);font-weight:800;font-size:22px;text-transform:uppercase}
+.plano-op span{font-size:13px;color:var(--mudo)}
+.plano-op:hover{border-color:var(--laranja);background:rgba(255,106,19,.08);transform:translateY(-2px)}
+.linha-form{display:flex;gap:10px;width:100%;max-width:520px}
+.linha-form input{text-transform:uppercase;letter-spacing:.06em}
+@media (max-width:760px){
+  .membros .acoes-topo .lg{display:none}.membros .acoes-topo .sm{display:inline}
+  .membros .marca{font-size:18px}
+  .grade-conta{grid-template-columns:minmax(0,1fr)}
+  .planos{grid-template-columns:minmax(0,1fr)}
+  .linha-form{flex-direction:column}
+  .caixa-login{padding:28px 20px}
+}
